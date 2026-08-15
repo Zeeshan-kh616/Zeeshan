@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>For My Birthday Girl ❤️</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Georgia,serif;background:#09070d;color:#fff;overflow-x:hidden}
+.bg{position:fixed;inset:0;background:radial-gradient(circle at 50% 20%,#4b1638 0,#180b1c 38%,#09070d 75%);z-index:-2}
+.stars{position:fixed;inset:0;z-index:-1;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:45px 45px;opacity:.12}
+section{min-height:100vh;padding:70px 22px;display:flex;align-items:center;justify-content:center;text-align:center}
+.card{max-width:760px;width:100%;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);backdrop-filter:blur(12px);border-radius:28px;padding:42px 25px;box-shadow:0 20px 70px #0008}
+h1{font-size:clamp(42px,11vw,86px);margin:12px 0;color:#ffd6ea;text-shadow:0 0 25px #ff4d9d66}
+h2{font-size:clamp(30px,7vw,52px);color:#ffd6ea}p{font-family:Arial,sans-serif;line-height:1.8;color:#eee;font-size:17px}
+button,.next{border:0;border-radius:999px;padding:15px 25px;background:#ff4d9d;color:white;font-size:16px;cursor:pointer;box-shadow:0 8px 25px #ff4d9d44}
+.small{font-family:Arial,sans-serif;color:#bbb;font-size:14px}.heart{font-size:70px;animation:pulse 1.5s infinite}@keyframes pulse{50%{transform:scale(1.12)}}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:25px 0}.photo{aspect-ratio:1;background:linear-gradient(135deg,#5b214d,#1c1222);border-radius:18px;display:flex;align-items:center;justify-content:center;color:#bbb;font-family:Arial;font-size:14px;border:1px dashed #ffffff33}
+.letter{text-align:left;background:#fff9;padding:25px;border-radius:20px;color:#24101e}.letter p{color:#24101e;font-family:Georgia,serif}
+#surprise{display:none;margin-top:25px}.reveal{margin-top:22px}
+footer{padding:30px;text-align:center;color:#999;font:14px Arial}
+@media(min-width:650px){.gallery{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<div class="bg"></div><div class="stars"></div>
+
+<section>
+  <div class="card">
+    <div class="heart">❤️</div>
+    <div class="small">A little something made just for you</div>
+    <h1>Happy Birthday,<br>My Love</h1>
+    <p>Tonight isn't just about your birthday. It's about celebrating the beautiful person who makes my world a little brighter.</p>
+    <button onclick="document.getElementById('love').scrollIntoView()">Open Your Surprise ✨</button>
+  </div>
+</section>
+
+<section id="love">
+  <div class="card">
+    <div class="small">To the girl who has my heart</div>
+    <h2>You Are My Favorite Person ❤️</h2>
+    <p>Out of all the people in this world, somehow I got lucky enough to find you. And honestly, that's one of my favorite things about my life.</p>
+    <p>I hope this new year of your life brings you the happiness, peace, love and beautiful moments you deserve.</p>
+    <button onclick="document.getElementById('memories').scrollIntoView()">Our Memories 📸</button>
+  </div>
+</section>
+
+<section id="memories">
+  <div class="card">
+    <div class="small">Replace these with your favorite pictures</div>
+    <h2>Little Pieces of Us 📸</h2>
+    <div class="gallery">
+      <div class="photo">YOUR PHOTO 1</div><div class="photo">YOUR PHOTO 2</div><div class="photo">YOUR PHOTO 3</div>
+      <div class="photo">YOUR PHOTO 4</div><div class="photo">YOUR PHOTO 5</div><div class="photo">YOUR PHOTO 6</div>
+    </div>
+    <button onclick="document.getElementById('letter').scrollIntoView()">One More Thing 💌</button>
+  </div>
+</section>
+
+<section id="letter">
+  <div class="card">
+    <div class="small">A letter from me to you</div>
+    <h2>For You, My Love 💌</h2>
+    <div class="letter">
+      <p>My love,</p>
+      <p>Happy birthday to the girl who means more to me than words can properly explain.</p>
+      <p>I don't know what the future has written for us, but I know that every moment with you is something I want to treasure. Your smile, your little habits, our conversations, the random moments — all of them mean more to me than you probably realize.</p>
+      <p>On your birthday, my only wish is that you always have reasons to smile. I hope you achieve everything you're dreaming about, and whenever life gets difficult, I hope you remember that someone out here is always cheering for you.</p>
+      <p>Thank you for being you. ❤️</p>
+      <p>Happy birthday, beautiful. I love you.</p>
+    </div>
+    <div class="reveal">
+      <button onclick="showSurprise()">Click Me ❤️</button>
+      <div id="surprise"><h2>You're my favorite birthday girl. 🎂❤️</h2><p>And yes… I'd choose you again.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>Made with ❤️ just for her</footer>
+<script>
+function showSurprise(){document.getElementById('surprise').style.display='block';}
+</script>
+</body>
+</html>
